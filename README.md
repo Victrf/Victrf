@@ -1,67 +1,122 @@
 # Hi, I'm Lokko Prince Emmanuel 👋
 
-### Full-Stack Developer | Web & Mobile Application Developer
+### Software Developer | Full-Stack Web & Mobile Applications
 
 I build real-world web and mobile applications with a focus on
-clean architecture, scalable APIs, responsive interfaces, and
-practical product workflows.
+reliable backend systems, responsive user interfaces, practical
+product workflows, and maintainable code.
 
-## 🚀 What I Work With
+I'm particularly interested in building products end-to-end —
+from the interface and API layer to databases, authentication,
+real-time communication, and deployment.
 
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
 - React
 - React Native
-- TypeScript
 - JavaScript
+- TypeScript
+- HTML
+- CSS
+- Tailwind CSS
+
+### Backend
 - Node.js
 - Express.js
 - NestJS
+- REST APIs
+- WebSockets / Socket.IO
+
+### Databases
 - PostgreSQL
 - MySQL
 - MongoDB
 - Prisma
-- REST APIs
-- WebSockets / Socket.IO
+- Mongoose
 
-## 🛠️ What I Build
+### Tools & Workflow
+- Git
+- GitHub
+- Vite
+- Zustand
+- React Router
+- AI-assisted development
+
+---
+
+## 🚀 What I Build
 
 - Full-stack web applications
 - Mobile applications
 - REST APIs and backend services
-- Real-time systems
+- Real-time applications
 - Authentication and authorization systems
 - Admin dashboards
 - Service-management platforms
 - E-commerce applications
 
+---
+
 ## 📌 Featured Projects
 
-### Courier Platform
-Full-stack courier/delivery platform with backend services and
-application workflows.
+### 🚚 Courier Platform
 
-**Tech:** Node.js, TypeScript, APIs, databases
+A backend system for a courier/delivery application, designed
+around real-world delivery workflows and application services.
 
-### Hydraulic Service Platform
-Service-management platform connecting customers, administrators,
-and technicians through a structured workflow.
+**Focus:** Backend architecture, APIs, databases, authentication,
+and application workflows.
 
-**Tech:** React, Node.js, TypeScript, WebSockets, databases
+[View repository](https://github.com/Victrf/courier-backend)
 
-### E-commerce Application
-A full-stack e-commerce application with product browsing,
-cart management, authentication, checkout, and admin-controlled
-product management.
+---
 
-**Tech:** React, Vite, Zustand, Node.js
+### 🔧 Hydraulic Service Platform
+
+A service-management platform designed to connect customers,
+administrators, and technicians through a structured workflow.
+
+The system covers service requests, administrative assignment,
+technician actions, reports, recommendations, and completion
+workflows.
+
+**Focus:** Full-stack architecture, APIs, real-time communication,
+authentication, authorization, and business workflows.
+
+---
+
+### 🛒 E-Commerce Application
+
+A React-based e-commerce application where an administrator
+controls the products available on the platform while customers
+can browse products, manage a cart, authenticate, and proceed
+through checkout.
+
+**Focus:** React architecture, routing, state management,
+product workflows, and user experience.
+
+---
 
 ## 🎯 Currently Focused On
 
-Building production-quality applications and improving my
-skills across frontend architecture, backend systems,
-databases, real-time applications, and AI-assisted development.
+- Building production-quality applications
+- Improving frontend architecture
+- Building scalable backend systems
+- Working with relational databases
+- Real-time application development
+- Full-stack product engineering
+- AI-assisted software development
 
-## 🤝 Let's Connect
+---
 
-- LinkedIn: [Your LinkedIn]
-- Portfolio: [Your Portfolio]
-- GitHub: [Your GitHub]
+## 🤝 Connect With Me
+
+- LinkedIn: [Lokko Prince Emmanuel](YOUR_LINKEDIN_URL)
+- GitHub: [@Victrf](https://github.com/Victrf)
+
+---
+
+> Building, learning, and shipping software one project at a time.
