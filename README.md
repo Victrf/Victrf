@@ -1,31 +1,4 @@
 
-
-https://github.com/user-attachments/assets/5b796a95-47e6-425c-8b2f-6c36ee56d48a
-
-
-
-https://github.com/user-attachments/assets/ac816aac-d557-493c-8247-8471200e5a94
-
-
-
-https://github.com/user-attachments/assets/78081252-17f1-4bb7-81ae-00e2d8ff7715
-
-
-
-https://github.com/user-attachments/assets/cc991bc4-6151-4baa-bbc7-bf685a1a2581
-
-
-
-https://github.com/user-attachments/assets/bf7dfaa7-246c-496f-96e1-b739db5a7e9b
-
-
-
-https://github.com/user-attachments/assets/e104d4a1-5f8e-4528-b706-862eae7d221b
-
-
-
-https://github.com/user-attachments/assets/cf6d447a-f1db-4fb1-904d-bfa4d7a0570e
-
 # Hi, I'm Lokko Prince Emmanuel 👋
 
 ### Software Developer | Full-Stack Web & Mobile Applications
